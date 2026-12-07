@@ -1,0 +1,13 @@
+hipotez,karşılaştırma,model_turu,test MAE farkı,%95 GA alt,%95 GA üst,GA tamamen 0'ın altında
+H1,M0 → M1,OLS,-0.54,-0.79,-0.29,True
+H1,M0 → M1,GAM,-0.49,-0.7,-0.26,True
+H1,M0 → M1,XGB,-0.45,-0.67,-0.21,True
+H1,M2 → M3,OLS,-1.18,-1.59,-0.78,True
+H1,M2 → M3,GAM,-1.08,-1.44,-0.7,True
+H1,M2 → M3,XGB,-1.08,-1.51,-0.67,True
+H2,M0 → M2,OLS,-38.65,-40.84,-36.54,True
+H2,M0 → M2,GAM,-39.61,-41.76,-37.47,True
+H2,M0 → M2,XGB,-39.81,-42.01,-37.6,True
+H2,M1 → M3,OLS,-39.3,-41.54,-37.17,True
+H2,M1 → M3,GAM,-40.2,-42.41,-38.02,True
+H2,M1 → M3,XGB,-40.45,-42.73,-38.21,True
