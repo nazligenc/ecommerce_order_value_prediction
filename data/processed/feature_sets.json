@@ -1,0 +1,49 @@
+{
+  "hedef": "log_order_total",
+  "sayisal": [
+    "quantity",
+    "discount_pct"
+  ],
+  "kategorik": [
+    "country",
+    "channel",
+    "device",
+    "payment_method",
+    "product_category"
+  ],
+  "grup": "customer_id",
+  "modeller": {
+    "M0": [
+      "quantity",
+      "country",
+      "channel",
+      "device",
+      "payment_method"
+    ],
+    "M1": [
+      "quantity",
+      "country",
+      "channel",
+      "device",
+      "payment_method",
+      "discount_pct"
+    ],
+    "M2": [
+      "quantity",
+      "country",
+      "channel",
+      "device",
+      "payment_method",
+      "product_category"
+    ],
+    "M3": [
+      "quantity",
+      "country",
+      "channel",
+      "device",
+      "payment_method",
+      "discount_pct",
+      "product_category"
+    ]
+  }
+}
