@@ -1,0 +1,30 @@
+{
+  "RF": {
+    "M0": {
+      "min_samples_leaf": 100
+    },
+    "M1": {
+      "min_samples_leaf": 100
+    },
+    "M2": {
+      "min_samples_leaf": 100
+    },
+    "M3": {
+      "min_samples_leaf": 50
+    }
+  },
+  "XGB": {
+    "M0": {
+      "max_depth": 2
+    },
+    "M1": {
+      "max_depth": 2
+    },
+    "M2": {
+      "max_depth": 2
+    },
+    "M3": {
+      "max_depth": 3
+    }
+  }
+}
